@@ -24,7 +24,7 @@
     "name": "Irek Romaniuk",
     "url": "https://irek.romaniuk.us/",
     "image": "https://irek.romaniuk.us/og-image.png",
-    "jobTitle": "Senior Advisor, Cybersecurity",
+    "jobTitle": "Security Forward Deployed Engineer",
     "worksFor": { "@type": "Organization", "name": "TransUnion" },
     "knowsAbout": ["Security engineering", "Security automation", "Vulnerability management", "Incident response", "Applied AI", "Python", "Splunk SOAR", "Ansible", "Network security", "Security audit"],
     "sameAs": ["https://linkedin.com/in/Romaniuk", "https://github.com/irom77", "https://www.youtube.com/@niuk9290"]
@@ -96,6 +96,7 @@
     .project-link { display: inline-flex; gap: 8px; align-items: center; color: var(--green); font-size: 11px; font-weight: 750; text-decoration: none; }
     .project:nth-child(4n) .project-link { color: var(--lime); }
     .project-link:hover { text-decoration: underline; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
     .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; margin-top: 16px; }
     .principle { padding: 18px; border-top: 2px solid var(--green); background: #ecebe3; }
     .principle h3 { margin: 0 0 7px; font-size: 13px; }
@@ -266,8 +267,11 @@
           </article>
           <article class="project">
             <div class="project-meta"><span>Game · Learning tool</span><span>TypeScript</span></div>
-            <div><h3>ContractPlay</h3><p>A browser app for playing, learning, and reviewing contract bridge, with configurable bots, SAYC and 2/1 bidding, PBN deal import, hand history, and card-play hints.</p></div>
-            <a class="project-link" href="https://github.com/irom77/ContractPlay" target="_blank" rel="noreferrer">View ContractPlay on GitHub <span aria-hidden="true">↗</span></a>
+            <div><h3>ContractPlay</h3><p>A browser app for playing, learning, and reviewing contract bridge, with configurable bots, SAYC and 2/1 bidding, PBN deal import, hand history, and card-play hints. It is live online: anyone can register and play.</p></div>
+            <div class="project-links">
+              <a class="project-link" href="https://contractplay.niuk.workers.dev/" target="_blank" rel="noreferrer">Play bridge online <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/irom77/ContractPlay" target="_blank" rel="noreferrer">View ContractPlay on GitHub <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
           <article class="project">
             <div class="project-meta"><span>AI · Video restoration</span><span>Python</span></div>
@@ -278,6 +282,14 @@
             <div class="project-meta"><span>Agent infrastructure</span><span>Documentation</span></div>
             <div><h3>Orca on WSL</h3><p>Setup and recovery notes for running a remote AI-agent runtime in Ubuntu on WSL and reaching it from desktop and mobile clients over Tailscale, written so no tokens or addresses are published.</p></div>
             <a class="project-link" href="https://github.com/irom77/orca-wsl-setup" target="_blank" rel="noreferrer">Read the Orca on WSL notes <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project">
+            <div class="project-meta"><span>AI · Game engine</span><span>Rust · Python</span></div>
+            <div><h3>Vektr64</h3><p>A chess engine written from scratch that plays rated blitz on Lichess as a bot. A PyTorch-trained network drives evaluation, and each new version must beat the current champion in gated tests before it plays, so the bot gets measurably stronger on a minimal budget.</p></div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/irom77/Vektr64" target="_blank" rel="noreferrer">View Vektr64 on GitHub <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://lichess.org/@/Vektr64" target="_blank" rel="noreferrer">See the bot on Lichess <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
         </div>
         <div class="principles" aria-label="Project principles">
@@ -610,7 +622,7 @@
             </div>
           </div>
           <div class="timeline">
-            <article class="role"><time>2021 — now</time><div><h3>Senior Advisor, Cybersecurity · TransUnion</h3><p>Security engineering, automation, response, vulnerability and threat management, and AI-powered tools for security teams.</p></div></article>
+            <article class="role"><time>2021 — now</time><div><h3>Security Forward Deployed Engineer (SFDE) · TransUnion</h3><p>Security engineering, automation, response, vulnerability and threat management, and AI-powered tools for security teams.</p></div></article>
             <article class="role"><time>2019 — 2021</time><div><h3>Senior Security Automation Engineer · Advisor360</h3><p>Security orchestration with Ansible, Splunk, and Python; Azure infrastructure and Kubernetes.</p></div></article>
             <article class="role"><time>2014 — 2019</time><div><h3>Senior Network Security & Automation Engineer · Commonwealth Financial Network</h3><p>Security automation and orchestration, firewall operations, and data-center migrations.</p></div></article>
             <article class="role"><time>2005 — 2014</time><div><h3>Network Security Engineering & IT Audit</h3><p>Global network and firewall engineering, security architecture, control assessments, and compliance audits.</p></div></article>
